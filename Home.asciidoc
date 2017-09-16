@@ -1,0 +1,3 @@
+Welcome to the gridSBUQF wiki!
+
+This is a package (on-building) supports the python-based research with NYSETAQ data in Stonybrook University Applied Math Department Quantitative Finance track. 
