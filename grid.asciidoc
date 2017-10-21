@@ -2,6 +2,7 @@ This is wiki page for grid module. There are two data class in this module: grid
 
 1. create a new dense grid by exact data:
 
+```
 In [1]: d0 = datetime.datetime(2016,1,1)
 In [2]: d1 = datetime.datetime(2017,1,1)
 In [3]: dates = cal.usCal()[d0: d1]
@@ -21,7 +22,7 @@ dte                       name
 2016-01-13 00:00:00+00:00 A     0.744864
 2016-01-14 00:00:00+00:00 A     0.232133
 2016-01-15 00:00:00+00:00 A     0.534522
-
+```
 
 2. create a new dense grid by pandas dataframe:
 
