@@ -10,7 +10,7 @@ import grid
 from util import cal
 ```
 
-1. create a new dense grid by exact data:
+create a new dense grid by exact data:
 
 ```python
 In [1]: d0 = datetime.datetime(2016,1,1)
@@ -29,7 +29,7 @@ dte                       name
 2016-01-08 00:00:00+00:00 A     0.222890
 ```
 
-2. create a new dense grid by pandas dataframe:
+create a new dense grid by pandas dataframe:
 
 ```python
 In [7]: g1 = grid.gridDense(data=g.pandasFrame)
@@ -45,7 +45,7 @@ dte                       name
 
 ```
 
-3. merge two dense grids:
+merge two dense grids:
 
 
 
