@@ -45,9 +45,22 @@ dte                       name
 
 ```
 
-merge two dense grids:
+append new data into grids:
 
+```python
+In [9]: g.append(numpy.random.randn(len(dates),1), field='lrts')
 
+In [10]: g
+Out[10]: 
+                                     pxs      lrts
+dte                       name                    
+2016-01-04 00:00:00+00:00 A     0.236836  0.726184
+2016-01-05 00:00:00+00:00 A     0.338224 -0.981050
+2016-01-06 00:00:00+00:00 A     0.666666  0.275739
+2016-01-07 00:00:00+00:00 A     0.582068 -0.828265
+2016-01-08 00:00:00+00:00 A     0.222890 -0.820539
+
+```
 
 
 
