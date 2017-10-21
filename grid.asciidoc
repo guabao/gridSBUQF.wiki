@@ -1,32 +1,39 @@
 This is wiki page for grid module. There are two data class in this module: grid.gridDense and grid.gridSparse.
 
+In order to do the following tutorial, you should first import some modules
+
+```
+import datetime
+import numpy
+
+import grid
+from util import cal
+```
+
 1. create a new dense grid by exact data:
 
 ```
 In [1]: d0 = datetime.datetime(2016,1,1)
-In [2]: d1 = datetime.datetime(2017,1,1)
+In [2]: d1 = datetime.datetime(2016,1,11)
 In [3]: dates = cal.usCal()[d0: d1]
-In [4]: pxs = numpy.random.rand(251)
+In [4]: pxs = numpy.random.rand(len(dates))
 In [5]: g = grid.gridDense(data=pxs[:, None], dtm=dates, name=['A'], field='pxs')
-In [6]: g.pandasFrame[:10]
+In [6]: g
 Out[6]:
                                      pxs
 dte                       name
-2016-01-04 00:00:00+00:00 A     0.935821
-2016-01-05 00:00:00+00:00 A     0.296426
-2016-01-06 00:00:00+00:00 A     0.123187
-2016-01-07 00:00:00+00:00 A     0.618627
-2016-01-08 00:00:00+00:00 A     0.626233
-2016-01-11 00:00:00+00:00 A     0.951481
-2016-01-12 00:00:00+00:00 A     0.060595
-2016-01-13 00:00:00+00:00 A     0.744864
-2016-01-14 00:00:00+00:00 A     0.232133
-2016-01-15 00:00:00+00:00 A     0.534522
+2016-01-04 00:00:00+00:00 A     0.236836
+2016-01-05 00:00:00+00:00 A     0.338224
+2016-01-06 00:00:00+00:00 A     0.666666
+2016-01-07 00:00:00+00:00 A     0.582068
+2016-01-08 00:00:00+00:00 A     0.222890
 ```
 
 2. create a new dense grid by pandas dataframe:
 
+```
 In [7]: g1 = grid.gridDense(data=g.pandasFrame)
+```
 
 3. merge two dense grids:
 
