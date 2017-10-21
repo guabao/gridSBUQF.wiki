@@ -31,7 +31,7 @@ dte                       name
 
 2. create a new dense grid by pandas dataframe:
 
-```
+```python
 In [7]: g1 = grid.gridDense(data=g.pandasFrame)
 In [8]: g1
 Out[8]: 
