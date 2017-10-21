@@ -6,11 +6,14 @@ the following code shows the simple usage of this module:
 
 First, we need import the module:
 
+```python
 In [1]: import datetime
 In [2]: from util import cal
+```
 
-1. ceating a us stock trading calendar:
+ceating a us stock trading calendar:
 
+```python
 In [3]: d0 = datetime.datetime(2016,1,1)
 In [4]: d1 = datetime.datetime(2017,1,1)
 In [5]: dates = cal.usCal()[d0: d1]
@@ -24,9 +27,11 @@ DatetimeIndex(['2016-01-04', '2016-01-05', '2016-01-06', '2016-01-07',
                '2016-12-21', '2016-12-22', '2016-12-23', '2016-12-27',
                '2016-12-28', '2016-12-29'],
               dtype='datetime64[ns, UTC]', length=251, freq='C')
+```
 
-2. get the previous/next trading days:
+get the previous/next trading days:
 
+```python
 In [10]: dt = datetime.datetime(2016, 1, 1)
 In [11]: cal.usCal().pre(dt)
 Out[11]: Timestamp('2015-12-30 00:00:00+0000', tz='UTC', freq='C')
@@ -39,10 +44,11 @@ Out[13]: Timestamp('2016-01-05 00:00:00+0000', tz='UTC', freq='C')
 
 In [14]: cal.usCal().next(dt, n=5)
 Out[14]: Timestamp('2016-01-12 00:00:00+0000', tz='UTC', freq='C')
+```
 
+test if the given day is a trading day or holiday:
 
-3. test if the given day is a trading day or holiday:
-
+```python
 In [15]: dt = [datetime.datetime(2016, 1, 1)+datetime.timedelta(days=i) for i in xrange(4)]
 
 In [16]: dt
@@ -57,4 +63,4 @@ Out[17]: array([False,  True,  True,  True], dtype=bool)
 
 In [18]: cal.usCal().isHoliday(dt)
 Out[18]: array([ True, False, False, False], dtype=bool)
-
+```
